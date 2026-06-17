@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Message for My Brother</title>
+<style>
+    body{
+        background: linear-gradient(135deg,#1e3c72,#2a5298);
+        color:white;
+        text-align:center;
+        font-family:Arial,sans-serif;
+        padding-top:100px;
+    }
+
+    button{
+        padding:15px 30px;
+        font-size:20px;
+        border:none;
+        border-radius:10px;
+        cursor:pointer;
+        background:#ffcc00;
+    }
+
+    h1{
+        font-size:40px;
+    }
+
+    p{
+        width:70%;
+        margin:auto;
+        font-size:22px;
+        line-height:1.6;
+    }
+</style>
+</head>
+<body>
+
+<h1>❤️ To My Brother ❤️</h1>
+
+<p>
+No matter where life takes us, you will always be one of the most important
+people in my life. Thank you for your support, your laughter, and all the
+memories we share. I love you more than words can express, and I am grateful
+every day to have you as my brother.
+</p>
+
+<br><br>
+
+<button onclick="playMessage()">▶ Play Voice Message</button>
+
+<script>
+function playMessage() {
+    const message = `
+    Dear Brother,
+    I just want you to know how much I love and appreciate you.
+    Thank you for always being there for me.
+    Your support, kindness, and strength mean the world to me.
+    No matter what happens in life, I will always be proud to call you my brother.
+    I love you very much.
+    `;
+
+    const speech = new SpeechSynthesisUtterance(message);
+    speech.rate = 0.9;
+    speech.pitch = 1.1;
+    speech.volume = 1;
+
+    speechSynthesis.speak(speech);
+}
+</script>
+
+</body>
+</html>
